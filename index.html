@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIZ IS BETTER LLC</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: #222;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        section {
+            padding: 100px 10%;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1679589317925-975b557ad5ac?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1331');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 200px 10%;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 26px;
+            max-width: 900px;
+            margin: 0 auto 40px auto;
+        }
+
+        .hero button {
+            padding: 20px 50px;
+            font-size: 22px;
+            background-color: #ffffff;
+            color: #222;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #222;
+            color: white;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 30px auto 0;
+            border-radius: 10px;
+        }
+
+        .services, .advantages, .process {
+            background-color: #fff;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            padding: 60px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .services-item, .advantage-item, .process-step {
+            margin-bottom: 40px;
+        }
+
+        .contacts {
+            background-color: #111;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 100px 10%;
+        }
+
+        .contacts-left {
+            max-width: 600px;
+        }
+
+        .contacts form {
+            background-color: #222;
+            padding: 40px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            width: 400px;
+        }
+
+        .contacts input, .contacts textarea {
+            margin-bottom: 20px;
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .contacts button {
+            padding: 15px;
+            font-size: 20px;
+            background-color: #ffffff;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contacts button:hover {
+            background-color: #00aaff;
+            color: white;
+        }
+
+        @media(max-width: 900px) {
+            .contacts {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .contacts form {
+                width: 100%;
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>BIZ IS BETTER LLC</h1>
+        <p>Empowering organizations to operate smarter, manage projects with precision, and make confident business decisions. 
+        We bridge strategy and execution to help you achieve measurable results and long-term stability.</p>
+        <button id="contactBtn">CONTACT US</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <h2>Who We Are</h2>
+        <p>
+            BIZ IS BETTER LLC is a business and project management consultancy helping companies enhance operations and deliver strategic initiatives effectively. 
+            We partner with clients to streamline administrative structures, improve workflow, and strengthen decision-making through tailored management solutions. 
+            Our consultants bring practical experience from multiple industries, ensuring that every recommendation is grounded in real business needs. 
+            From startups to established enterprises, we focus on efficiency, transparency, and sustainable growth. 
+            Our team’s mission is simple: to make your business processes not just better, but exceptional.
+        </p>
+        <img src="https://plus.unsplash.com/premium_photo-1664297620562-dfbdba7eaf0d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fEJ1c2luZXNzJTIwYW5kJTIwYWRtaW5pc3RyYXRpdmUlMjBtYW5hZ2VtZW50JTJDJTIwcHJvamVjdCUyMG1hbmFnZW1lbnQlMkMlMjBidXNpbmVzcyUyMGNvbnN1bHRhbmN5JTIwYWN0aXZpdGllc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Team working together">
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <h2>What We Do Best</h2>
+
+        <div class="services-item">
+            <h3>Business & Administrative Management</h3>
+            <p>We analyze and optimize internal structures, ensuring your operations are streamlined and aligned with long-term goals. 
+            Our approach increases accountability, reduces waste, and strengthens overall organizational performance.</p>
+        </div>
+
+        <div class="services-item">
+            <h3>Project Management</h3>
+            <p>From planning to execution, we provide full-cycle project management support. 
+            Our experts ensure your projects stay on schedule, within budget, and deliver measurable business outcomes.</p>
+        </div>
+
+        <div class="services-item">
+            <h3>Business Consultancy</h3>
+            <p>We deliver actionable insights and strategies that enable better decision-making. 
+            Whether it’s market entry, restructuring, or scaling operations, our consultancy drives clarity and confident growth.</p>
+        </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages">
+        <h2>Why Clients Choose Us</h2>
+
+        <div class="advantage-item">
+            <h3>Practical Expertise</h3>
+            <p>Our consultants bring years of hands-on experience in managing complex organizations and projects across industries.</p>
+        </div>
+
+        <div class="advantage-item">
+            <h3>Customized Solutions</h3>
+            <p>We don’t believe in one-size-fits-all. Every strategy is designed around your company’s unique objectives and challenges.</p>
+        </div>
+
+        <div class="advantage-item">
+            <h3>Transparent Collaboration</h3>
+            <p>We work as an extension of your team, maintaining open communication and full accountability at every step.</p>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <h2>How We Work</h2>
+
+        <div class="process-step">
+            <h3>1. Discovery & Assessment</h3>
+            <p>We start by analyzing your organization’s structure, goals, and challenges to identify key improvement areas.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>2. Strategy Development</h3>
+            <p>Our experts craft a tailored roadmap combining data-driven analysis with practical business insight.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>3. Implementation & Support</h3>
+            <p>We work alongside your team to implement solutions effectively and monitor progress to ensure lasting impact.</p>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts" id="contacts">
+        <div class="contacts-left">
+            <h2>Let’s Build Something Better</h2>
+            <p>We’d love to learn more about your business challenges and explore how we can help you move forward with confidence.  
+            Reach out today — your next breakthrough starts with a simple conversation.</p>
+            <p><strong>Email:</strong> hello@bizisbetter.org<br>
+            <strong>Address:</strong> 305 Elizabeth Ave NW, Massillon, OH 44646, US</p>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <script>
+        // Smooth scroll to contacts section
+        document.getElementById("contactBtn").addEventListener("click", function() {
+            document.getElementById("contacts").scrollIntoView({ behavior: "smooth" });
+        });
+    </script>
+
+</body>
+</html>
